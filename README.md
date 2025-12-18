@@ -67,7 +67,7 @@ https://github.com/kundarapurevanth/Personal-Protofilo.git
 
 * GitHub: [https://github.com/kundarapurevanth](https://github.com/kundarapurevanth)
 * LinkedIn: www.linkedin.com/in/revanth-kundarapu-648552356
-* Email: [your-email@example.com](mailto:kundarapurevanth7@gmail.com)
+* Email: [kundarapurevanth7@gmail.com](mailto:kundarapurevanth7@gmail.com)
 
 This project is open-source and free to use for learning and personal purposes.
 
